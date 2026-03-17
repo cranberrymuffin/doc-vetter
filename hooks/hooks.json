@@ -1,0 +1,15 @@
+{
+  "hooks": [
+    {
+      "type": "PostToolUse",
+      "matcher": "Edit|Write|MultiEdit",
+      "command": "node \"${CLAUDE_PLUGIN_ROOT}/src/post-tool-hook.mjs\"",
+      "timeout": 5
+    },
+    {
+      "type": "UserPromptSubmit",
+      "command": "node \"${CLAUDE_PLUGIN_ROOT}/src/user-prompt-hook.mjs\"",
+      "timeout": 120
+    }
+  ]
+}

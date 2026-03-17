@@ -1,0 +1,33 @@
+{
+  "name": "doc-vetter",
+  "version": "0.1.0",
+  "description": "Detects semantic conflicts between code changes and documentation using a two-hook Claude Code pipeline",
+  "type": "module",
+  "main": "src/post-tool-hook.mjs",
+  "scripts": {
+    "test": "node --test test/**/*.test.mjs",
+    "test:watch": "node --test --watch test/**/*.test.mjs"
+  },
+  "files": [
+    "src/",
+    "hooks/",
+    ".claude-plugin/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "keywords": [
+    "documentation",
+    "hooks",
+    "conflict-detection",
+    "claude-code",
+    "developer-experience"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.79.0"
+  }
+}

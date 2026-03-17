@@ -1,0 +1,5 @@
+{
+  "enabled": true,
+  "skip": ["*.test.js", "node_modules/**"],
+  "minSeverityToSurface": "medium"
+}

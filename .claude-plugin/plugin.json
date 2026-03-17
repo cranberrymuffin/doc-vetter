@@ -1,0 +1,18 @@
+{
+  "name": "doc-vetter",
+  "version": "0.1.0",
+  "description": "Detects semantic conflicts between code changes and documentation using a two-hook Claude Code pipeline",
+  "author": {
+    "name": "Aparna",
+    "email": "",
+    "url": ""
+  },
+  "homepage": "https://github.com/aparna/doc-vetter#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aparna/doc-vetter.git"
+  },
+  "license": "MIT",
+  "keywords": ["documentation", "hooks", "conflict-detection", "claude-code", "developer-experience"],
+  "hooks": "./hooks/hooks.json"
+}
